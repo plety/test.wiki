@@ -1,0 +1,1 @@
+v-for="item in list"  v-bind:class="{ active: item.isActive }" @click="change(item,index)">{{item.text}}
