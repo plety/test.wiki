@@ -4,12 +4,17 @@ Welcome to the test wiki!
     <h1>{{ msg }}</h1>
     <h2>Essential Links</h2>
     <ul>
+<span>yuanliad</span>
+<span>Yak4whx#</span>
+<span>yuanliad@isoftstone.com</span>
+<span>dhy%ck6F</span>
       <li v-for="item in list"  v-bind:class="{ active: item.isActive }" @click="change(item,index)">{{item.text}}</li>
     </ul>
   </div>
 </template>
 
 <script>
+
 
 
   export default {
