@@ -60,3 +60,15 @@ a {
 }
   .active{color:#42b983}
 </style>
+
+
+
+
+var  flag = window.sessionStorage.getItem("flag");
+    console.log(flag);
+    if(!flag){
+        setTimeout(function(){
+            window.location.reload()
+        },1000);
+        window.sessionStorage.setItem("flag","true");
+    }
